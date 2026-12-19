@@ -1,0 +1,24 @@
+{
+  "name": "find-the-hidden-ball",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion: FIND THE HIDDEN BALL (1080x1920, 30fps, 60s) - satu video = satu level",
+  "scripts": {
+    "sfx": "node scripts/sfx.js",
+    "studio": "node scripts/sfx.js && remotion studio src/index.ts",
+    "render": "node scripts/sfx.js && remotion render src/index.ts FindTheHiddenBall out/find-the-hidden-ball.mp4",
+    "check": "tsc --noEmit && tsx scripts/check-engine.ts"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "@remotion/google-fonts": "4.0.550",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.3"
+  }
+}
